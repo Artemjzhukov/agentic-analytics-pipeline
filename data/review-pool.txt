@@ -1,0 +1,10 @@
+# Пул компаний для ручного пролика (стабильный файл, обновляется автоматически)
+# Формат: Компания | ссылка
+Blue Harbour | https://blueharbour.example/careers
+Disabled Fixture Inc | https://disabled.example/careers
+Kestrel AI | https://kestrel.example/careers
+Lumen Health | https://lumen.example/careers
+Meridian Retail | https://meridian.example/careers
+Northwind Data | https://northwind.example/jobs
+Orbit Systems | https://orbit.example/careers
+Vertex Labs | https://vertex.example/careers

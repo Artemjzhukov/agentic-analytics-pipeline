@@ -1,0 +1,5 @@
+# Normalise line endings so a Windows checkout does not produce diff noise.
+# Text files are stored with LF; Windows batch files keep CRLF, because cmd.exe
+# expects it.
+* text=auto eol=lf
+*.cmd text eol=crlf

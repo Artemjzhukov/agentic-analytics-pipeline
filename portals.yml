@@ -1,0 +1,18 @@
+# Synthetic fixture for the showcase build (3 invented companies).
+portals:
+  - name: Example Analytics Co
+    careers_url: https://jobs.ashbyhq.com/example-analytics
+    notes: "Fixture: a supported ATS board — scanned automatically."
+    enabled: true
+
+  - name: Sample Labs
+    careers_url: https://sample-labs.example/careers
+    scan_method: websearch
+    scan_query: 'site:sample-labs.example "data analyst"'
+    notes: "Fixture: no supported ATS — handed to the agent for a manual pass."
+    enabled: true
+
+  - name: Disabled Fixture Inc
+    careers_url: https://disabled.example/careers
+    notes: "Fixture: disabled entries are excluded from the manual-review page."
+    enabled: false

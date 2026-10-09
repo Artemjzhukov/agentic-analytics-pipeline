@@ -1,0 +1,6 @@
+[
+  { "title": "Ready to send: Sample Labs - Product Data Analyst (3.8/5)", "url": "output/sample-cover.pdf", "company": "Sample Labs", "role": "Product Data Analyst", "note": "Fixture card: has a link, so it lands in the action group." },
+  { "title": "Sent: Example Analytics Co - Senior Data Analyst", "url": "https://jobs.ashbyhq.com/example-analytics", "company": "Example Analytics Co", "note": "Fixture card: Applied in the tracker, so it lands in the in-progress group." },
+  { "group": "info", "title": "Scan report: 190 boards, ~17k postings, 1 new match", "url": "", "company": "", "note": "Fixture card: no link, so it lands in the info group." },
+  { "title": "Fixture Fintech - below threshold, not sending", "url": "https://fixture-fintech.example/jobs", "company": "Fixture Fintech", "note": "Fixture card: Discarded in the tracker, so it collapses to a single line." }
+]

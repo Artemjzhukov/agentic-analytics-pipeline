@@ -1,0 +1,18 @@
+# Пролик компаний — заметки (ЕДИНЫЙ файл, без даты)
+#
+# Формат: Компания | URL | примечание
+# Пометки: интересно / мусор / не IT / есть Грузия / remote-friendly / стажировка
+# Компания с примечанием автоматически исчезает со страницы пролика.
+# ↓↓↓ впиши вывод напротив компании, остальное не трогай ↓↓↓
+
+## К проверке (свежая порция — 6)
+Blue Harbour |  |
+Disabled Fixture Inc | https://disabled.example/careers |
+Kestrel AI |  |
+Meridian Retail |  |
+Northwind Data |  |
+Orbit Systems |  |
+
+## Проверено ранее (2) — эти исключены со страницы
+Lumen Health | https://lumen.example/careers | not IT, finance only
+Vertex Labs | https://vertex.example/careers | interesting, has a data team
